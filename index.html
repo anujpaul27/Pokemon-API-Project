@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dim">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéDex</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <header>
+        <div class="w-8/12 mx-auto border-2 bg-gray-800 border-gray-800 h-40 mt-10 rounded-xl  ">
+            <div class="flex justify-between align-center p-5 ">
+                <h1 class="text-3xl  font-bold  ">PokéDex</h1>
+
+                <label class="toggle text-base-content">
+                    <input type="checkbox" value="synthwave" onclick="Theme()" />
+
+                    <svg aria-label="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"
+                            stroke="currentColor">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2"></path>
+                            <path d="M12 20v2"></path>
+                            <path d="m4.93 4.93 1.41 1.41"></path>
+                            <path d="m17.66 17.66 1.41 1.41"></path>
+                            <path d="M2 12h2"></path>
+                            <path d="M20 12h2"></path>
+                            <path d="m6.34 17.66-1.41 1.41"></path>
+                            <path d="m19.07 4.93-1.41 1.41"></path>
+                        </g>
+                    </svg>
+
+                    <svg aria-label="moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none"
+                            stroke="currentColor">
+                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                        </g>
+                    </svg>
+
+                </label>
+
+            </div>
+            <div class="w-11/12 mx-auto ">
+                <input id="input" type="text" class="input w-2/3  " placeholder="Search PokéDex">
+                <select class="btn  w-20">
+                    <option disabled selected>All Type</option>
+                    <option>Animation</option>
+                    <option>Static</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <main id="card-container" class="w-8/12 mx-auto mt-4 grid grid-cols-3 ">
+        <!-- Loading state -->
+        <div class="col-span-3 flex items-center justify-center">
+            <span class="loading loading-spinner loading-lg text-secondary"></span>
+        </div>
+    </main>
+
+    <div id="card-container2" class="w-8/12 mx-auto mt-4  ">
+
+    </div>
+
+    <dialog id="my_modal_1" class="modal ">
+
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
